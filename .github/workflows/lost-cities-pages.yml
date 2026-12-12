@@ -10,12 +10,12 @@ on:
 permissions: {}
 concurrency:
   group: lost-cities-pages
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   package:
     if: github.ref == 'refs/heads/main'
-    runs-on: ubuntu-24.04-arm
+    runs-on: ubuntu-slim
     timeout-minutes: 6
     permissions:
       contents: read
@@ -39,7 +39,7 @@ jobs:
   deploy:
     if: github.ref == 'refs/heads/main'
     needs: package
-    runs-on: ubuntu-24.04-arm
+    runs-on: ubuntu-slim
     timeout-minutes: 12
     environment:
       name: github-pages

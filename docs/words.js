@@ -32,7 +32,7 @@ const WORDS = {
   "restartPrompt": "Clear progress saved in this browser?",
   "share": "Share score",
   "shared": "Score copied",
-  "proxyNote": "For safety, model locations are rounded to 10 km. The center uses the same grid.",
+  "proxyNote": "Your pin and the towns snap to a 10 km grid. The center averages those rounded towns and can land between grid points. Its median miss is 77.94 km here and 78.51 km in the full study.",
   "labTitle": "The model lab",
   "labIntro": "We replicated the archive-informed historical medians in Barjamovic et al. (2019), 61.61 and 136.28 km.",
   "jointTitle": "Joint refit",
