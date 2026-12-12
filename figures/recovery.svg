@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="808" viewBox="0 0 1280 808" role="img" aria-labelledby="title desc">
+<title id="title">Anatolian trade and the limits of terrain</title>
+<desc id="desc">Eight of fifteen cities improve. The nominal 90 percent regions cover four. Dropping Šalatuwar reverses the western preference for Purušhaddum.</desc>
+<style>text{font-family:Arial,Helvetica,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1280" height="808" fill="#fbfaf6"/>
+<rect x="0" y="0" width="1280" height="124" fill="#102d36"/>
+<text x="42" y="34" fill="#aecfcb" font-size="14" font-weight="700" text-anchor="start">OLD ASSYRIAN TRADE     /     TERRAIN TEST     /     15 HELD-OUT CITIES</text>
+<text x="42" y="78" fill="#ffffff" font-size="39" font-weight="700" text-anchor="start">Omitting Šalatuwar flips the result for Purušhaddum</text>
+<text x="43" y="106" fill="#e7f1ec" font-size="19" font-weight="400" text-anchor="start">Terrain helped in eight of fifteen tests. Both models missed eleven towns with their nominal 90% regions.</text>
+<line x1="647" y1="158" x2="647" y2="729" stroke="#cbd7d5" stroke-width="1"/>
+<text x="42" y="171" fill="#102d36" font-size="25" font-weight="700" text-anchor="start">How much did terrain help?</text>
+<text x="42" y="201" fill="#486369" font-size="17" font-weight="400" text-anchor="start">Distance error saved by switching to travel costs, in km</text>
+<text x="163.0" y="238" fill="#486369" font-size="14" font-weight="500" text-anchor="middle">-40</text>
+<line x1="163.0" y1="246" x2="163.0" y2="674" stroke="#cbd7d5" stroke-width="1"/>
+<text x="285.0" y="238" fill="#486369" font-size="14" font-weight="500" text-anchor="middle">-20</text>
+<line x1="285.0" y1="246" x2="285.0" y2="674" stroke="#cbd7d5" stroke-width="1"/>
+<text x="407.0" y="238" fill="#486369" font-size="14" font-weight="500" text-anchor="middle">0</text>
+<line x1="407.0" y1="246" x2="407.0" y2="674" stroke="#203c43" stroke-width="1"/>
+<text x="529.0" y="238" fill="#486369" font-size="14" font-weight="500" text-anchor="middle">+20</text>
+<line x1="529.0" y1="246" x2="529.0" y2="674" stroke="#cbd7d5" stroke-width="1"/>
+<text x="42" y="263" fill="#203c43" font-size="16" font-weight="400" text-anchor="start">Wahšušana</text>
+<rect x="407" y="251" width="115.45481163" height="12" fill="#087868"/>
+<text x="529.45481163" y="263" fill="#087868" font-size="15" font-weight="700" text-anchor="start">+18.9</text>
+<text x="42" y="292" fill="#203c43" font-size="16" font-weight="400" text-anchor="start">Hurama</text>
+<rect x="407" y="280" width="106.27104020000002" height="12" fill="#087868"/>
+<text x="520.2710402" y="292" fill="#087868" font-size="15" font-weight="700" text-anchor="start">+17.4</text>
+<text x="42" y="321" fill="#203c43" font-size="16" font-weight="400" text-anchor="start">Tapaggas</text>
+<rect x="407" y="309" width="59.25967803369997" height="12" fill="#087868"/>
+<text x="473.25967803369997" y="321" fill="#087868" font-size="15" font-weight="700" text-anchor="start">+9.7</text>
+<text x="42" y="350" fill="#203c43" font-size="16" font-weight="400" text-anchor="start">Malitta</text>
+<rect x="407" y="338" width="22.336597530000063" height="12" fill="#087868"/>
+<text x="436.33659753000006" y="350" fill="#087868" font-size="15" font-weight="700" text-anchor="start">+3.7</text>
+<text x="42" y="379" fill="#203c43" font-size="16" font-weight="400" text-anchor="start">Mamma</text>
+<rect x="407" y="367" width="3.6526075929999706" height="12" fill="#087868"/>
+<text x="417.65260759299997" y="379" fill="#087868" font-size="15" font-weight="700" text-anchor="start">+0.6</text>
+<text x="42" y="408" fill="#203c43" font-size="16" font-weight="400" text-anchor="start">Karahna</text>
+<rect x="407" y="396" width="3.4976149500000133" height="12" fill="#087868"/>
+<text x="417.49761495" y="408" fill="#087868" font-size="15" font-weight="700" text-anchor="start">+0.6</text>
+<text x="42" y="437" fill="#203c43" font-size="16" font-weight="400" text-anchor="start">Timelkiya</text>
+<rect x="407" y="425" width="2.7424837499999626" height="12" fill="#087868"/>
+<text x="416.74248374999996" y="437" fill="#087868" font-size="15" font-weight="700" text-anchor="start">+0.4</text>
+<text x="42" y="466" fill="#203c43" font-size="16" font-weight="400" text-anchor="start">Unipsum</text>
+<rect x="407" y="454" width="2.619956648999903" height="12" fill="#087868"/>
+<text x="416.6199566489999" y="466" fill="#087868" font-size="15" font-weight="700" text-anchor="start">+0.4</text>
+<text x="42" y="495" fill="#203c43" font-size="16" font-weight="400" text-anchor="start">Šalatuwar</text>
+<rect x="397.38616576" y="483" width="9.613834240000017" height="12" fill="#ad452d"/>
+<text x="390.38616576" y="495" fill="#ad452d" font-size="15" font-weight="700" text-anchor="end">-1.6</text>
+<text x="42" y="524" fill="#203c43" font-size="16" font-weight="400" text-anchor="start">Zimishuna</text>
+<rect x="396.36227283" y="512" width="10.637727170000005" height="12" fill="#ad452d"/>
+<text x="389.36227283" y="524" fill="#ad452d" font-size="15" font-weight="700" text-anchor="end">-1.7</text>
+<text x="42" y="553" fill="#203c43" font-size="16" font-weight="400" text-anchor="start">Hattus</text>
+<rect x="395.6884650000001" y="541" width="11.311534999999878" height="12" fill="#ad452d"/>
+<text x="388.6884650000001" y="553" fill="#ad452d" font-size="15" font-weight="700" text-anchor="end">-1.9</text>
+<text x="42" y="582" fill="#203c43" font-size="16" font-weight="400" text-anchor="start">Kaneš</text>
+<rect x="350.8464298700002" y="570" width="56.15357012999982" height="12" fill="#ad452d"/>
+<text x="343.8464298700002" y="582" fill="#ad452d" font-size="15" font-weight="700" text-anchor="end">-9.2</text>
+<text x="42" y="611" fill="#203c43" font-size="16" font-weight="400" text-anchor="start">Hanaknak</text>
+<rect x="213.71581101800004" y="599" width="193.28418898199996" height="12" fill="#ad452d"/>
+<text x="206.71581101800004" y="611" fill="#ad452d" font-size="15" font-weight="700" text-anchor="end">-31.7</text>
+<text x="42" y="640" fill="#203c43" font-size="16" font-weight="400" text-anchor="start">Samuha</text>
+<rect x="203.508915624" y="628" width="203.491084376" height="12" fill="#ad452d"/>
+<text x="196.508915624" y="640" fill="#ad452d" font-size="15" font-weight="700" text-anchor="end">-33.4</text>
+<text x="42" y="669" fill="#203c43" font-size="16" font-weight="400" text-anchor="start">Ulama</text>
+<rect x="188.88039192000005" y="657" width="218.11960807999995" height="12" fill="#ad452d"/>
+<text x="181.88039192000005" y="669" fill="#ad452d" font-size="15" font-weight="700" text-anchor="end">-35.8</text>
+<text x="42" y="709" fill="#102d36" font-size="21" font-weight="700" text-anchor="start">Median paired gain of 0.43 km</text>
+<text x="42" y="736" fill="#486369" font-size="16" font-weight="400" text-anchor="start">The threshold was 10 km and wins in at least 12 tests.</text>
+<text x="684" y="171" fill="#102d36" font-size="25" font-weight="700" text-anchor="start">What moves Purušhaddum west?</text>
+<text x="684" y="201" fill="#486369" font-size="17" font-weight="400" text-anchor="start">Model weight west of 32.5° E under different anchor choices</text>
+<text x="684" y="230" fill="#ad452d" font-size="16" font-weight="700" text-anchor="start">Exploratory sensitivity. These weights are poorly calibrated.</text>
+<text x="684" y="271" fill="#203c43" font-size="17" font-weight="400" text-anchor="start">Structural anchors</text>
+<rect x="904" y="257" width="274" height="16" fill="#dce5e1"/>
+<rect x="904" y="257" width="268.9359272872" height="16" fill="#102d36"/>
+<text x="1239" y="271" fill="#102d36" font-size="16" font-weight="700" text-anchor="end">98.2%</text>
+<text x="684" y="323" fill="#203c43" font-size="17" font-weight="400" text-anchor="start">Itinerary Šalatuwar</text>
+<rect x="904" y="309" width="274" height="16" fill="#dce5e1"/>
+<rect x="904" y="309" width="263.9625961134" height="16" fill="#102d36"/>
+<text x="1239" y="323" fill="#102d36" font-size="16" font-weight="700" text-anchor="end">96.3%</text>
+<text x="684" y="375" fill="#203c43" font-size="17" font-weight="400" text-anchor="start">Ulama omitted</text>
+<rect x="904" y="361" width="274" height="16" fill="#dce5e1"/>
+<rect x="904" y="361" width="225.0345028714" height="16" fill="#102d36"/>
+<text x="1239" y="375" fill="#102d36" font-size="16" font-weight="700" text-anchor="end">82.1%</text>
+<text x="684" y="427" fill="#203c43" font-size="17" font-weight="700" text-anchor="start">Šalatuwar omitted</text>
+<rect x="904" y="413" width="274" height="16" fill="#dce5e1"/>
+<rect x="904" y="413" width="7.265914417419999" height="16" fill="#102d36"/>
+<text x="1239" y="427" fill="#102d36" font-size="16" font-weight="700" text-anchor="end">2.7%</text>
+<text x="684" y="497" fill="#203c43" font-size="17" font-weight="400" text-anchor="start">Three B anchors</text>
+<rect x="904" y="483" width="274" height="16" fill="#dce5e1"/>
+<rect x="904" y="483" width="262.5720827198" height="16" fill="#102d36"/>
+<text x="1239" y="497" fill="#102d36" font-size="16" font-weight="700" text-anchor="end">95.8%</text>
+<text x="684" y="549" fill="#203c43" font-size="17" font-weight="400" text-anchor="start">Three F anchors</text>
+<rect x="904" y="535" width="274" height="16" fill="#dce5e1"/>
+<rect x="904" y="535" width="15.624842317039999" height="16" fill="#102d36"/>
+<text x="1239" y="549" fill="#102d36" font-size="16" font-weight="700" text-anchor="end">5.7%</text>
+<line x1="684" y1="459" x2="1239" y2="459" stroke="#cbd7d5" stroke-width="1"/>
+<text x="684" y="597" fill="#486369" font-size="16" font-weight="400" text-anchor="start">B and F switch the positions assigned to Šalatuwar, Ulama</text>
+<text x="684" y="620" fill="#486369" font-size="16" font-weight="400" text-anchor="start">and Wahšušana together using the archived inventory.</text>
+<text x="684" y="676" fill="#102d36" font-size="21" font-weight="700" text-anchor="start">The strongest test is still missing</text>
+<text x="684" y="706" fill="#203c43" font-size="16" font-weight="400" text-anchor="start">An independently dated route through a secure anchor</text>
+<text x="684" y="730" fill="#203c43" font-size="16" font-weight="400" text-anchor="start">could distinguish the rival locations without this assumption.</text>
+<line x1="42" y1="757" x2="1239" y2="757" stroke="#cbd7d5" stroke-width="1"/>
+<text x="42" y="786" fill="#486369" font-size="14" font-weight="400" text-anchor="start">Source   Barjamovic et al. (2019), Harvard Dataverse, DVN/P81WBZ    /    Conditional count model    /    Research note · specialist review pending</text>
+</svg>

@@ -1,0 +1,42 @@
+{
+  "public/deep_past/OA_Lexicon_eBL.csv": {
+    "sha256": "60065c3101ecc57a8c0010354bf5a118034056aeec6c01eb625525c88a1e1a31",
+    "bytes": 3514873,
+    "mirror": "https://github.com/hirman742/deep-past-/blob/28829799b16d28b748f9f13d22152afaa275d315/deep-past-initiative-machine-translation/OA_Lexicon_eBL.csv",
+    "official_sha256_equal": null,
+    "retrieved": "2026-12-12"
+  },
+  "public/deep_past/Sentences_Oare_FirstWord_LinNum.csv": {
+    "sha256": "ec8f5b17047fcfa1ed59290f29248bf8836bfc607928719bb9bb4c840c3cb470",
+    "bytes": 1985652,
+    "mirror": "https://github.com/hirman742/deep-past-/blob/28829799b16d28b748f9f13d22152afaa275d315/deep-past-initiative-machine-translation/Sentences_Oare_FirstWord_LinNum.csv",
+    "official_sha256_equal": null,
+    "retrieved": "2026-12-12"
+  },
+  "public/deep_past/published_texts.csv": {
+    "sha256": "cd76c2549a3e27a2bff831d9370945e67d7c925a65155e83e94e730c0cdcea74",
+    "bytes": 11139758,
+    "mirror": "https://github.com/hirman742/deep-past-/blob/28829799b16d28b748f9f13d22152afaa275d315/deep-past-initiative-machine-translation/published_texts.csv",
+    "official_sha256_equal": true,
+    "retrieved": "2026-12-12"
+  },
+  "public/deep_past/train.csv": {
+    "sha256": "b0f3ebc8a5b0709018c61ddb4e7e01262b975674f72482962c9354fdfd9c0178",
+    "bytes": 1627432,
+    "mirror": "https://github.com/hirman742/deep-past-/blob/28829799b16d28b748f9f13d22152afaa275d315/deep-past-initiative-machine-translation/train.csv",
+    "official_sha256_equal": true,
+    "retrieved": "2026-12-12"
+  },
+  "public/cdli/oad.txt": {
+    "sha256": "e18adf21bcb308916ff75e0da33f629085d2dbde5ac91dd40d0e7521a2515242",
+    "mirror": "https://github.com/Nino-cunei/oldassyrian/blob/34bcbc6d069090e7e0542c88fe31190377a2201b/sources/cdli/transcriptions/0.1/oad.txt",
+    "bytes": 8215402,
+    "retrieved": "2026-12-12"
+  },
+  "official/admissible_regions/Input/merged_itinerary.csv": {
+    "sha256": "1590b4635a5d7ed16b023a7779723823f7c1e19db3052d259b93508d03ad0e0a",
+    "bytes": 26291,
+    "archive": "https://doi.org/10.7910/DVN/P81WBZ",
+    "retrieved": "2026-12-12"
+  }
+}
