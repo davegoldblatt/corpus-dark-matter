@@ -1,10 +1,12 @@
-# Where was Purušhaddum?
+# We haven't found the lost city of Purušhaddum.
+
+Purušhaddum is a documented Old Assyrian trading town in Bronze Age Anatolia. We have no field identification and cannot exclude the western inland proposal or the Acemhöyük area. **Specialist review is pending.**
 
 [Read the case file](CASE-FILE.md) · [Four-page illustrated brief](Purushaddum.pdf) · [Reproduce the analysis](REPRODUCE.md)
 
 An Old Assyrian letter describes four messengers taking two roads toward one town. Could those roads help locate Purušhaddum? Even if each party passed through the town its road was named for, **92.44% of the tested land area still fits both routes**.
 
-The strongest apparent result depends on a single trading partner. With Šalatuwar in the terrain model, the western region gets 98.15% of the score weight. Remove it and that falls to 2.65%. Neither figure is a probability of finding the town. **We cannot rule out either proposed region.** The readings are provisional and await specialist review.
+The strongest apparent result depends on a single trading partner. With Šalatuwar in the terrain model, the western region gets 98.15% of the score weight. Remove it and that falls to 2.65%. Neither figure is a probability of finding the town. We seek Assyriologists and independent evidence of dated, completed journey legs or matched travel times. Please send no site coordinates.
 
 ![Terrain improves eight of fifteen fixed-anchor tests. Omitting Šalatuwar shifts the score from west to central Anatolia.](figures/recovery.svg)
 
