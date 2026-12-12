@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#081e27">
+<title>The Lost Cities Challenge</title>
+<meta name="description" content="Can you locate a Bronze Age town using its trading partners? Play the 15-town challenge, test the models and follow the search for Purušhaddum.">
+<link rel="icon" href="seal.svg" type="image/svg+xml"><link rel="preload" href="tablet.webp" as="image">
+<link rel="stylesheet" href="site.css">
+<script defer src="data.js"></script><script defer src="words.js"></script><script defer src="app.js"></script><script defer src="play.js"></script>
+</head>
+<body>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20.5 10c0 5.3-8.5 12-8.5 12S3.5 15.3 3.5 10A8.5 8.5 0 0 1 20.5 10Z"/><circle cx="12" cy="10" r="3"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6c-2.7-2-6.1-2.6-10-2v15c4.1-.6 7.5 0 10 2 2.5-2 5.9-2.6 10-2V4c-3.8-.6-7.4 0-10 2v15"/></symbol>
+<symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7a11.55 11.55 0 0 0-3.65 22.5c.57.1.79-.24.79-.55l-.01-2.17c-3.22.7-3.9-1.36-3.9-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.09 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.38.97.11-.75.41-1.26.73-1.55-2.56-.28-5.27-1.28-5.27-5.7 0-1.26.46-2.29 1.2-3.1-.12-.28-.52-1.46.12-3.05 0 0 .97-.31 3.19 1.19a11 11 0 0 1 5.8 0c2.2-1.5 3.18-1.19 3.18-1.19.64 1.59.24 2.77.12 3.05.75.81 1.2 1.84 1.2 3.1 0 4.43-2.71 5.41-5.29 5.7.42.35.79 1.05.79 2.13l-.01 3.17c0 .31.21.66.8.55A11.55 11.55 0 0 0 12 .7"/></symbol>
+<symbol id="icon-layers" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5ZM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol>
+<symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+<symbol id="link" viewBox="0 0 24 24"><path d="M9 15l6-6M11 6l2.4-2.4a5 5 0 0 1 7 7L18 13M6 11l-2.4 2.4a5 5 0 0 0 7 7L13 18"/></symbol>
+</svg>
+<header id="top"><div class="wrap bar">
+<a class="brand" href="#top"><img src="seal.svg" alt=""><span data-w="brand"></span></a>
+<nav id="navigation"><a href="#play" data-w="navPlay"></a><a href="#case" data-w="navCase"></a><a href="#lab" data-w="navLab"></a></nav>
+<a class="git" data-git=""><svg><use href="#github"/></svg><span data-w="navCode"></span></a>
+<button class="menu" aria-controls="navigation" aria-expanded="false" aria-label="Menu"><i></i><i></i></button>
+</div></header>
+<main>
+<section id="home">
+<div class="hero-atlas" aria-hidden="true">
+ <svg class="trail" viewBox="0 0 1000 680" preserveAspectRatio="xMidYMid slice">
+ <defs><pattern id="grid" width="94" height="94" patternUnits="userSpaceOnUse"><path d="M94 0H0V94" fill="none" stroke="#afc9ca" stroke-width=".7" opacity=".21"/></pattern></defs>
+ <rect width="1000" height="680" fill="url(#grid)"/>
+ <g class="route"><path d="M-10 630 C140 603 140 303 230 280 S343 308 390 420 S511 395 550 370 S660 370 680 430 S784 462 780 460 Q925 423 1020 115"/><path d="M72 142 Q355 304 390 420 T720 527 T1010 250"/><path d="M-25 365 C147 418 215 245 360 290 T550 370 Q630 195 814 240 T1030 154"/></g>
+ <g id="atlasPoints"></g>
+ </svg>
+</div>
+<div class="wrap spread">
+ <div class="intro">
+ <div class="where"><span></span>Bronze Age Anatolia</div>
+ <h1 data-w="title"></h1>
+ <p class="dek" data-w="intro"></p>
+ <div class="actions"><a class="btn primary" href="#play"><svg><use href="#pin"/></svg><span id="start" data-w="start"></span></a><a class="btn ghost" href="#case"><svg><use href="#book"/></svg><span data-w="secondary"></span></a></div>
+ <p class="verdict"><a href="#case" data-w="verdict"></a></p>
+ </div>
+ <figure class="artifact">
+ <svg class="instrument" viewBox="-260 -260 520 520" aria-hidden="true"><g fill="none" stroke="currentColor"><circle r="233" opacity=".64" stroke-width=".8"/><circle r="206" opacity=".4" stroke-dasharray="2 5"/><circle r="193" opacity=".6" stroke-width=".75"/><g id="ticks"></g><path d="M-252 0H252M0-252V252" stroke-width=".7" opacity=".66"/></g><g id="diamonds"></g></svg>
+ <img class="tablet" fetchpriority="high" src="tablet.webp" alt="Illustration of a clay tablet covered in wedge-shaped impressions">
+ <figcaption data-w="artCaption"></figcaption>
+ </figure>
+</div>
+<div class="wrap stats" aria-label="Study sample">
+ <div><strong>198</strong><span>Clay tablets</span></div><i></i>
+ <div><strong>15</strong><span>Reference towns</span></div><i></i>
+ <div><strong>10</strong><span>Lost towns in the study</span></div>
+ <a class="down" href="#case" aria-label="Read about the search"><span></span></a>
+</div>
+</section>
+<section id="case" class="paper"><div class="wrap">
+ <div class="caseGrid">
+ <div><p class="tag" data-w="caseTitle"></p><h2 data-w="verdict"></h2><p data-w="caseIntro"></p><a class="ink" data-git="/blob/main/CASE-FILE.md" data-w="readFull"></a></div>
+ <div class="caseDetail">
+ <h3 data-w="forkTitle"></h3><p data-w="fork"></p>
+ <figure class="roads"><svg viewBox="0 0 440 142" role="img" aria-label="Two road names link an inferred origin to the intended destination, with two messengers on each road."><g stroke="#477d78" stroke-width="1.7" fill="none"><path d="M68 71C151 71 118 27 219 27S296 71 367 71"/><path d="M68 71C151 71 118 115 219 115S296 71 367 71" stroke-dasharray="4 4"/></g><g fill="#123542"><circle cx="68" cy="71" r="5"/><circle cx="367" cy="71" r="5"/><circle cx="219" cy="27" r="4"/><circle cx="219" cy="115" r="4"/></g><g fill="#bc652e"><circle r="4" cx="154" cy="40"/><circle r="4" cx="166" cy="35"/><circle r="4" cx="154" cy="102"/><circle r="4" cx="166" cy="107"/></g>
+ <g text-anchor="middle"><text x="61" y="96">Wahšušana</text><text x="219" y="16">Ulama</text><text x="219" y="137">Šalatuwar</text><text x="374" y="96">Purušhaddum</text></g></svg>
+ <figcaption><a href="https://dergipark.org.tr/tr/download/article-file/771369">Kt 83/k 117, lines 10–18</a> · Schematic</figcaption></figure>
+ </div></div></div></section>
+<section id="lab"><div class="wrap">
+ <div class="head"><h2 data-w="labTitle"></h2><p data-w="labIntro"></p></div>
+ <div class="experiment">
+ <div><h3 data-w="anchorTitle"></h3><p data-w="anchorBody"></p><div class="switches" id="anchors"></div></div>
+ <div class="weights" aria-live="polite"><div id="weightLabel"></div><div id="weightBars"></div><p class="small" data-w="labCaution"></p></div>
+ </div>
+ <div class="experiment">
+ <div><h3 data-w="jointTitle"></h3><p data-w="jointBody"></p><div class="switches" id="modelChoice"><button data-model="joint_grid" aria-pressed="true">Joint grid</button><button data-model="conditional" aria-pressed="false">Fixed anchors</button></div></div>
+ <div class="performance"><div class="lineTop"><div><span>Straight line</span><strong id="medianA"></strong></div><div><span>Terrain</span><strong id="medianB"></strong></div><div><span>Paired gain</span><strong id="paired"></strong></div></div>
+ <div id="pairs"></div><div class="lineFoot" id="pairInfo" aria-live="polite"></div></div>
+ </div>
+</div></section>
+<section id="letter" class="paper"><div class="wrap caseGrid">
+ <div><p class="tag"><a href="https://oare.byu.edu/epigraphies/236ee90d-67c9-4881-a334-14466c73d9c2">Ka 410</a></p><h2 data-w="fiveTitle"></h2><p data-w="five"></p></div>
+ <div class="calculator"><h3 data-w="travelTitle"></h3><p data-w="travelHelp"></p>
+ <div class="fields"><label><span data-w="targetDays"></span><input type="number" min="1" max="365" step="1" id="target" value="13"></label><label><span data-w="controlDays"></span><input id="control" type="number" value="8" min="2" max="365" step="1"></label></div>
+ <div id="outcome" aria-live="polite"></div><p class="fine" data-w="caution"></p></div></div></section>
+<section id="contribute"><div class="wrap"><img alt="" width="50" height="50" src="seal.svg"><h2 data-w="helpTitle"></h2><p data-w="helpBody"></p>
+<div class="actions"><a class="btn primary" id="evidence" data-w="evidenceButton"></a><a class="btn ghost" id="algorithm" data-w="codeButton"></a></div>
+<div><a class="ink" data-git="/blob/main/REPRODUCE.md">Reproduction guide</a> &nbsp;·&nbsp; <a class="ink" data-git="/blob/main/Purushaddum.pdf">Illustrated PDF</a></div></div></section>
+</main>
+<footer><div class="wrap"><p data-w="credits"></p>
+<p>Relief from <a href="https://doi.org/10.7289/V5C8276M">NOAA ETOPO1</a>. Hydrography from Natural Earth via the <a href="https://doi.org/10.7910/DVN/P81WBZ">2019 deposit</a>. Modern terrain. Historical positions are approximate.</p>
+<p>Dave Goldblatt · <a data-git="">GitHub</a></p></div></footer>
+<dialog id="game" aria-label="The Lost Cities Challenge"><div class="playHeader">
+<a class="brand" href="#top"><img src="seal.svg" alt=""><span data-w="brand"></span></a>
+<span id="round" aria-live="polite"></span>
+<button id="closeGame" title="Close" aria-label="Close challenge"><svg><use href="#cross"/></svg></button></div>
+<div id="progress"></div>
+<div id="playing">
+ <div class="map"><svg tabindex="0" id="atlas" role="application" aria-label="Anatolia. Use arrow keys to move the marker in ten kilometre steps. Press Enter to place or confirm your guess." viewBox="-100 -100 1000 680"><image id="relief" href="relief-wide.webp" x="-100" y="-100" width="1000" height="680"/><g id="points"></g><g id="pred"></g></svg>
+ <div class="mapBar"><button title="Zoom in" aria-label="Zoom in" id="zoomIn">+</button><button title="Zoom out" aria-label="Zoom out" id="zoomOut">−</button><button title="Switch terrain style" aria-label="Switch terrain style" id="layers"><svg><use href="#icon-layers"/></svg></button></div>
+ <div class="north" aria-hidden="true">N<div></div></div><div class="scale">100 km</div></div>
+ <div id="panel"></div>
+</div>
+<div id="summary" hidden></div>
+</dialog>
+</body></html>
