@@ -2,7 +2,7 @@
 
 Purušhaddum is a documented Old Assyrian trading town in Bronze Age Anatolia. We have no field identification and cannot exclude the western inland proposal or the Acemhöyük area. **Specialist review is pending.**
 
-[Read the case file](CASE-FILE.md) · [Four-page illustrated brief](Purushaddum.pdf) · [Reproduce the analysis](REPRODUCE.md)
+[Read the case file](CASE-FILE.md) · **[Play The Lost Cities Challenge](https://davegoldblatt.github.io/corpus-dark-matter/)** · [Four-page illustrated brief](Purushaddum.pdf) · [Reproduce the analysis](REPRODUCE.md)
 
 **The Lost Cities Challenge** · Fifteen reference towns take turns hiding. Place them closer than our formula can. [Download the project](https://github.com/davegoldblatt/corpus-dark-matter/archive/refs/heads/main.zip), unzip it and open `docs/index.html` in a browser to play offline.
 
